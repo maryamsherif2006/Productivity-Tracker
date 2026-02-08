@@ -1,0 +1,425 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: black;
+}
+.web-text{
+    font-family: "Libre Baskerville", serif;
+}
+/* --------------bg--------------------- */
+.video-bg {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1; 
+}
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* --------------buttons--------------------- */
+.slick-dots {
+    position:sticky;
+    top: 600px;
+    width: 100%;
+    text-align: center; 
+    padding: 20px;
+    margin: 0;
+}
+
+
+
+
+element.style {
+    height: 600px !important;
+    opacity: 1;
+    width: 8638px;
+    transform: translate3d(-1234px, 0px, 0px);
+}
+
+.slick-dots li {
+    display: inline-block;
+    margin: 0 5px; 
+}
+
+.slick-dots li button {
+    background-color: #5f585846;
+    border: 2px solid #5f58581b;
+    box-shadow: 0 0 50px 25px rgba(20, 20, 31, 0.361);
+    border-radius: 50%;
+    width: 15px;
+    height: 15px; 
+    padding: 0;
+    font-size: 0;
+    cursor: pointer;
+    transition: background-color 0.7s;
+}
+
+.slick-dots li.slick-active button {
+    box-shadow: 0 0 5px 5px #c0c9e3f1, 0 0 20px 10px #c0c9e3f1;
+    border: none;
+    background-color: white; 
+}
+
+.slick-dots li button:hover {
+    box-shadow: 0 0 5px 5px #c0c9e3f1, 0 0 20px 10px #c0c9e3f1;
+    border: none;
+    background-color: #c0c9e3f1; 
+}
+/* --------------win1--------------------- */
+.counter{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.time-div{
+    position: relative;
+    width: 300px ;
+    height:300px;
+    font-family: "Libre Baskerville", serif;
+    color: white;
+    font-size: 200px;
+    text-align: center;
+    border-radius: 50%;
+    padding: 0;
+    z-index: 5;
+    letter-spacing: 0;
+
+}
+
+.hd{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height:300px;
+    border-radius: 50%;
+    border: 10px solid rgba(47, 48, 52, 0.536);
+    padding: 0;
+}
+
+.timer-text{
+    color:white;
+    font-family: "Libre Baskerville", serif;
+}
+
+.content {
+    position: relative;
+    z-index: 1; 
+}
+.start{
+    display: flex;
+    justify-content: center;
+    height: 80px;
+    margin-top: 50px;
+}
+#start-bt{
+  /* margin-top: 100px; */
+  width: 130px;
+  height: 50px;
+  font-size: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color:white;
+  font-family:  "Libre Baskerville", serif;
+   background-color: rgba(0, 0, 0, 0.381); 
+  box-shadow: 0 0 10px 1px #c0c9e3f1, 0 0 5px #c0c9e3f1;
+  border: 0.01px solid #c0c9e3a1;
+  transition: box-shadow 0.5s;
+}
+#start-bt:hover {
+    box-shadow: 0 0 10px 10px #c0c9e3f1, 0 0 20px #c0c9e3f1;
+    border: none;
+    /* background-color: #c0c9e3f1;  */
+}
+.nos{
+    display: flex;
+    justify-content: center;
+}
+#NOS{
+    font-size: 20px;
+    color: white;
+}
+
+.edit-container,.Add-container{
+    position: absolute;
+    z-index: 100;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    /* background-color: rgba(79, 77, 77, 0.49);
+    border-radius: 10px;    
+    backdrop-filter: blur(5px); */
+}
+.edit-w,.Add-w{
+    width: 350px;
+    height: 200px;
+    position: absolute;
+    left: 450px;
+    /* background-color: #4b4848; */
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.381); 
+    border: white solid 1px;   
+    backdrop-filter: blur(5px);
+}
+.edit-w input {
+  width: 150px;
+  border: 2px solid #c0c9e3f1;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background-color:#d5d5d5;
+  margin-left: 10px;
+  font-family: "Libre Baskerville", serif;
+}
+.Add-w input {
+  width: 150px;
+  border: 2px solid #c0c9e3f1;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background-color:#d5d5d5;
+  margin-left: 10px;
+  font-family: "Libre Baskerville", serif;
+}
+.edit-w input:focus {
+  outline: none;
+  border-color: #c0c9e3f1;
+  box-shadow: 0 0 5px 5px #c0c9e3f1, 0 0 10px #c0c9e3f1;
+}
+.Add-w input:focus {
+  outline: none;
+  border-color: #c0c9e3f1;
+  box-shadow: 0 0 5px 5px #c0c9e3f1, 0 0 10px #c0c9e3f1;
+}
+.edit-l,.Add-task-l{
+    font-size: 15px;
+    color: #e2e2e2f1;
+    font-family: "Libre Baskerville", serif;
+}
+.close-mark{
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 7px;
+}
+.edit-cont,.Add-cont{
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.edit-con,.Add-con{
+    display: flex;
+    flex-direction: row-reverse;
+}
+.setting-btn {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+   background-color: rgba(0, 0, 0, 0.381); 
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  /* box-shadow: 0px 0px 0px 2px rgb(212, 209, 255); */
+}
+.bar {
+  width: 50%;
+  height: 2px;
+  background-color: rgb(229, 229, 229);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  border-radius: 2px;
+}
+.bar::before {
+  content: "";
+  width: 2px;
+  height: 2px;
+  background-color: rgb(126, 117, 255);
+  position: absolute;
+  border-radius: 50%;
+  border: 2px solid white;
+  transition: all 0.3s;
+  box-shadow: 0px 0px 5px white;
+}
+.bar1::before {
+  transform: translateX(-4px);
+}
+.bar2::before {
+  transform: translateX(4px);
+}
+.setting-btn:hover .bar1::before {
+  transform: translateX(4px);
+  box-shadow: 0 0 5px 5px #c0c9e3f1, 0 0 10px #c0c9e3f1;
+}
+.setting-btn:hover .bar2::before {
+  transform: translateX(-4px);
+  box-shadow: 0 0 5px 5px #c0c9e3f1, 0 0 10px #c0c9e3f1;
+}
+
+.con-bt{
+   margin-right:10px ;
+   margin-bottom:10px ;
+   border: none;
+   border-radius: 3px;
+   font-family: "Libre Baskerville", serif;
+   font-size: 15px;
+   cursor: pointer;
+   overflow: hidden;
+   outline: none;
+   /* position: relative; */
+   transition: box-shadow 0.5s;
+   border: 2px solid #c0c9e3f1;
+   
+}
+.con-bt:hover {
+    box-shadow: 0 0 5px 5px #c0c9e3f1, 0 0 10px #c0c9e3f1;
+    /* background-color: #c0c9e3f1;  */
+}
+
+/* ================== win 2 ================ */
+
+.Add-bt{
+   font-family: "Libre Baskerville", serif;
+   margin-left: 500px;
+   border: 2px solid white;
+  background-color: rgba(28, 24, 24, 0.439);
+  border-radius: 0.9em;
+  cursor: pointer;
+  transition: all ease-in-out 0.4s;
+  font-size: 16px;
+
+}
+.Add-bt span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-weight: 600;
+}
+.Add-bt:hover{
+     background-color: rgba(0, 0, 0, 0.381); 
+     box-shadow: 0 0 5px 1px #c0c9e3f1, 0 0 10px #c0c9e3f1;
+}
+.Add-l{
+    margin-right: 10px;
+}
+#Add{
+    border-radius: 5px;
+    margin: 5px;
+    border: none;
+}
+.h-bt{
+    width: 100px;
+    text-decoration: none;
+    border: none;
+    background: none;
+    color: white;
+     position: relative;           
+      overflow: hidden;
+      cursor: pointer;
+      transition: all 0.4s ease;
+      border-radius: 10px;
+}
+.h-bt::before{
+      content: "";
+      position: absolute;
+      width: 30px;                  
+      height: 5px;
+      border: 10px solid rgba(255, 255, 255, 0.277);
+      background: none;
+      /* background: #6366f1; */
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(1);   
+      transition: transform 0.5s ;  
+      pointer-events: none;
+      visibility: hidden;
+}
+.h-bt:hover::before {
+    visibility: visible;
+      transform: translate(-50%, -50%) scale(4);   
+}
+.task{
+    cursor: pointer;
+}
+.fa-fade-hover:hover {
+  animation: fa-fade 1s infinite;
+  --fa-animation-duration: 1s;          
+  --fa-fade-opacity: 0.5;                
+}
+.right{
+   margin-right: 500px;
+}
+.left{
+   margin-left: 300px;
+   visibility: hidden;
+}
+.completed-task:hover .left{
+    visibility: visible;
+}
+.task:hover .left{
+    visibility: visible;
+}
+.task-name{
+    width: 200px;
+}
+.li{
+    margin-left: 3px;
+}
+.task-cont{
+   background-color: rgba(0, 0, 0, 0.381);  
+   border: white solid 1px;
+}
+/* -------------       win3       ------------------- */
+.row.justify-content-center {
+    display: flex;
+    align-items: stretch; 
+}
+
+.block{
+    width: 300px;
+    height: 250px;
+    color: white;
+    font-family: "Libre Baskerville", serif;
+    margin: 15px;
+    border-radius: 10px;
+     background-color: rgba(0, 0, 0, 0.381);  
+    border: white solid 1px;
+    justify-content: center;
+    transition: box-shadow 0.5s;
+}
+.block:hover{
+     box-shadow: 0 0 5px 5px #c0c9e3f1, 0 0 10px #c0c9e3f1;
+}
+
+.block-icon{
+   font-size: 40px;
+   margin-bottom: 5px;
+   margin-top: 50px;
+}
+
+.Acounter{
+    font-size: 30px;
+}
+.third-icon{
+    margin-right: 30px;
+}
+.block-title{
+    margin-top: 5px;
+}

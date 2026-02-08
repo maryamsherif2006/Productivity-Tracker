@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./node_modules/animate.css/animate.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="./style/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./style/styles.css">
+</head>
+
+<body>
+    <div class="video-bg">
+        <video autoplay loop muted>
+            <source src="./style/video/93838-641767489_small.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+
+    <div class="content  m-5">
+        <div class="single-item">
+            <div class="win1 win wow animate__animated animate__fadeIn">
+                <div class="edit-container d-none">
+                    <div class="edit-w">
+                    <div class="close-mark">
+                        <i class="fa-solid fa-xmark close-bt" style="color: #dbe2f9;"></i>
+                    </div>
+                    <div class="edit-cont">
+                    <label for="dur" class="edit-l">Duration in min :</label>
+                    <input type="number" id="dur" class="user-min">
+                    </div>
+                    <div class="edit-con">
+                        <button type="submit" class="con-bt"> <span>Confirm</span></button>
+                    </div>
+                    
+                    </div>
+                </div>
+                <button class="setting-btn">
+                <span class="bar bar1"></span>
+                <span class="bar bar2"></span>
+                <span class="bar bar1"></span>
+                </button>
+                <div class="counter">
+                    <div class="min-main">
+                        <div class="min-div time-div mx-5">
+                            <p class="min">25</p>
+                            <div class="hd">
+                            </div>
+                            <div class="middle"></div>
+                        </div>
+
+                        <p class="text-center m-1 timer-text">Minutes</p>
+                    </div>
+                    <div class="sec-main">
+
+                        <div class="sec-div time-div mx-5">
+                            <p class="sec">00</p>
+                            <div class="hd">
+                            </div>
+                            <div class="middle"></div>
+                        </div>
+
+                        <p class="text-center m-1 timer-text">Seconds</p>
+                    </div>
+
+
+                </div>
+                <div class="start">
+                    <button id="start-bt">Start</button>
+                </div>
+                <div class="nos">
+                    <p id="NOS">#</p>
+                </div>
+            </div>
+            <div class="win2 win wow animate__animated animate__fadeIn">
+                <div class="edit-container edit-task-container d-none">
+                    <div class="edit-w edit-task-w">
+                        <div class="close-mark edit-task-cm">
+                            <i class="fa-solid fa-xmark close-bt edit-close-bt" style="color: #dbe2f9;"></i>
+                        </div>
+                        <div class="edit-cont edit-task-cont">
+                            <label for="tas" class="edit-l">New Task :</label>
+                            <input type="text" id="tas" class="user-min user-new-task">
+                        </div>
+                        <div class="edit-con">
+                            <button type="submit" class="con-bt edit-con-bt"> <span>Confirm</span></button>
+                        </div>
+                
+                    </div>
+                </div>
+                <div class="task-header d-flex m-4">
+                    <div class="all-bt">
+                        <button class="ms-3 web-text h-bt">All</button>
+                    </div>
+                    <div class="tasks-bt">
+                        <button class="mx-2 web-text h-bt me-2">To Do</button>
+                    </div>
+                    <div class="completed-bt">
+                        <button class="mx-2 web-text h-bt ms-2">Completed</button>
+                    </div>
+                    <div class="add-task-bt">
+                        <button class="Add-bt web-text"><span>
+                            <svg height="24" width="24" viewBox="0 0 24 24" class="Addc" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M0 0h24v24H0z" fill="none"></path>
+                                <path d="M11 11V5h2v6h6v2h-6v6h-2v-6H5v-2z" fill="currentColor"></path>
+                            </svg>
+                            <label for="Add" class="Add-l Addc">Add</label>
+                            <input type="text" id="Add" maxlength="20">
+                        </span></button>
+                    </div>
+                </div>
+                <div class="cur-tasks m-5 p-3 rounded-1 task-cont">
+                    <div class="task d-flex justify-content-around">
+                        <div class="right d-flex">
+                             <i class="fa-regular fa-square mt-1 me-2 task ri-act"
+                        style="color: #ffffff;"></i>
+                        <p class="text-white web-text task-name act-task">task 1</p>
+                        </div>
+                       <div class="left d-flex">
+                        <i class="fa-solid fa-pen-to-square fa-fade-hover li li-e" style="color: #ffffff;"></i>
+                        <i class="fa-solid fa-trash fa-fade-hover li li-d" style="color: #ffffff;"></i>
+                       </div>
+                    </div>
+                </div>
+                <div class="completed-tasks m-5 ">
+                    <div class="completed-task d-flex task-cont p-1 rounded-1 justify-content-around">
+                        <div class="right d-flex">
+                            <i class="fa-regular fa-square-check mt-1 me-2 task ri-comp" 
+                        style="color: #ffffff;"></i>
+                        <p class="text-white web-text text-decoration-line-through task-name comp-task">task</p>
+                        </div>
+                        <div class="left d-flex">
+                             <i class="fa-solid fa-pen-to-square fa-fade-hover li li-e" style="color: #ffffff;"></i>
+                        <i class="fa-solid fa-trash fa-fade-hover li li-d" style="color: #ffffff;"></i>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="win3 win">.
+                <div class="stat container justify-content-center align-content-center">
+                    <div class="row justify-content-center">
+                         <div class="col-6 task-num block text-center flex-column">
+                    <i class="fa-regular fa-clipboard block-icon text-center" style="color: #ffffff;"></i>
+                    <h3 class="block-title">Total Tasks</h3>
+                    <p class="Acounter t-counter"></p>
+                 </div>
+                 <div class="col-6 num-comp-task block text-center flex-column">
+                    <i class="fa-solid fa-list-check block-icon text-center" style="color: #ffffff;"></i>
+                    <h3 class="block-title">Completed</h3>
+                    <p class="Acounter c-counter"></p>
+                 </div>
+                    </div>
+                    <div class="row justify-content-center ">
+                         <div class="col-12 num-study block text-center flex-column">
+                    <div class="row"><i class="fa-regular fa-clock block-icon third-icon" style="color: #ffffff;"></i></div>
+                    <div class="row">
+                    <h3 class="block-title">Study Sessions</h3></div>
+                    <div class="row"> 
+                        <p class="Acounter s-counter"></p>
+                    </div>
+                   
+                 </div> 
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="./style/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
+
+
+
+
