@@ -25,7 +25,7 @@ let confirm = $('.con-bt');
 let close = $('.close-bt');
 let editContainer = $('.edit-container');
 let editWin = $('.edit-w');
-const btAudio = new Audio('../style/Audio/startbt.mp3')
+const btAudio   = new Audio('style/Audio/startbt.mp3');
 
 const SAVED_COUNT_KEY = "pomodoroStudySessions";
 
@@ -144,8 +144,8 @@ let Add = $('.add-task-bt');
 let taskName = $('#Add');
 let edit = $('.li-e');
 let deleteTask = $('.li-d');
-const taskAudio = new Audio('../style/Audio/taskAudio.mp3');
-const delAudio = new Audio('../style/Audio/del1.mp3');
+const taskAudio = new Audio('style/Audio/taskAudio.mp3');
+const delAudio  = new Audio('style/Audio/del1.mp3');
 let editName = $('#tas');
 let tCounter = 0;
 let cCounter = 0;
